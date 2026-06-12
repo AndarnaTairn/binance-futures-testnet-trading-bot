@@ -1,0 +1,112 @@
+2026-06-12 17:24:11 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:24:16 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:24:16 [ERROR] bot.cli: Credentials missing. BINANCE_API_KEY or BINANCE_SECRET_KEY environment variables not set.
+2026-06-12 17:24:25 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:24:25 [WARNING] bot.cli: CLI validation failed: Price is required for LIMIT orders.
+2026-06-12 17:24:30 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:24:30 [WARNING] bot.cli: CLI validation failed: Price should not be specified for MARKET orders.
+2026-06-12 17:24:35 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:24:35 [WARNING] bot.cli: CLI validation failed: Stop price is required for STOP_MARKET orders (use --stop-price).
+2026-06-12 17:24:41 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:24:41 [WARNING] bot.cli: CLI validation failed: Price should not be specified for STOP_MARKET orders.
+2026-06-12 17:24:45 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:24:45 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.01, price=None, stop_price=None
+2026-06-12 17:24:45 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'price': None, 'stop_price': None}
+2026-06-12 17:24:45 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.01, price=None, stop_price=None
+2026-06-12 17:24:45 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-12 17:24:45 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1781265285163&recvWindow=5000&signature=***
+2026-06-12 17:24:45 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'mock...6789'}
+2026-06-12 17:24:46 [INFO] bot.client: API Response received: Status 401 | Time 1121 ms
+2026-06-12 17:24:46 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Content-Length': '46', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 11:54:46 GMT', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Server': 'nginx', 'x-mbx-used-weight-1m': '-1', 'x-response-time': '0ms', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 957cf26246f54280f08550abee12d72c.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'MAA51-P1', 'X-Amz-Cf-Id': 'Jh2lPr7kA8Xa49mfSw8IdodyhL4cWxlx5U5bm-HLabQt68hwxLfBJA=='}
+2026-06-12 17:24:46 [DEBUG] bot.client: Response body: {"code":-2014,"msg":"API-key format invalid."}
+2026-06-12 17:24:46 [WARNING] bot.client: API returned error: Status 401 | Code -2014 | Message: API-key format invalid.
+2026-06-12 17:27:32 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:27:32 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.001, price=None
+2026-06-12 17:27:32 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-06-12 17:27:32 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-06-12 17:27:32 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-12 17:27:32 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1781265452358&recvWindow=5000&signature=***
+2026-06-12 17:27:32 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'mock...6789'}
+2026-06-12 17:27:33 [INFO] bot.client: API Response received: Status 401 | Time 697 ms
+2026-06-12 17:27:33 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Content-Length': '46', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 11:57:32 GMT', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Server': 'nginx', 'x-mbx-used-weight-1m': '-1', 'x-response-time': '0ms', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 858dd97a674d59c4606a8a54e3ff0a3e.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'MAA51-P1', 'X-Amz-Cf-Id': 'rKv-0qxSQWhO4qVGIH88Negln3-6fEmBupQvhYbi1xJQO6enQKxnWw=='}
+2026-06-12 17:27:33 [DEBUG] bot.client: Response body: {"code":-2014,"msg":"API-key format invalid."}
+2026-06-12 17:27:33 [WARNING] bot.client: API returned error: Status 401 | Code -2014 | Message: API-key format invalid.
+2026-06-12 17:27:37 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:27:37 [WARNING] bot.cli: CLI validation failed: LIMIT orders require price.
+2026-06-12 17:31:58 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:31:58 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.001, price=None
+2026-06-12 17:31:58 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-06-12 17:31:58 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-06-12 17:31:58 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-12 17:31:58 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1781265718716&recvWindow=5000&signature=***
+2026-06-12 17:31:58 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'mock...6789'}
+2026-06-12 17:31:59 [INFO] bot.client: API Response received: Status 401 | Time 1069 ms
+2026-06-12 17:31:59 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Content-Length': '46', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 12:01:59 GMT', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Server': 'nginx', 'x-mbx-used-weight-1m': '-1', 'x-response-time': '0ms', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 e775b4692ad833a43a61c4c71adbc5be.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'KIX82-P4', 'X-Amz-Cf-Id': '3YCwmlSaTrmBd--04L1Qi-KHYEsBb-0X2mD9VKtOPJQN8jz_k8IbLA=='}
+2026-06-12 17:31:59 [DEBUG] bot.client: Response body: {"code":-2014,"msg":"API-key format invalid."}
+2026-06-12 17:31:59 [WARNING] bot.client: API returned error: Status 401 | Code -2014 | Message: API-key format invalid.
+2026-06-12 18:28:10 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 18:28:10 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.001, price=None
+2026-06-12 18:28:10 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-06-12 18:28:10 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-06-12 18:28:10 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-12 18:28:10 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1781269090869&recvWindow=5000&signature=***
+2026-06-12 18:28:10 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'wnMs...qFK6'}
+2026-06-12 18:28:11 [INFO] bot.client: API Response received: Status 400 | Time 941 ms
+2026-06-12 18:28:11 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Content-Length': '46', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 12:58:11 GMT', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Server': 'nginx', 'x-mbx-used-weight-1m': '-1', 'x-mbx-order-count-10s': '1', 'x-mbx-order-count-1m': '1', 'x-response-time': '5ms', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 13b950432740e5a758f98163cbef73a6.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'KIX82-P4', 'X-Amz-Cf-Id': 'II1xZ4lAgv4ItRD2y5nefl9grqD7wWnl1Qbyi6uHKKNT_2e5S9ljKA=='}
+2026-06-12 18:28:11 [DEBUG] bot.client: Response body: {"code":-2019,"msg":"Margin is insufficient."}
+2026-06-12 18:28:11 [WARNING] bot.client: API returned error: Status 400 | Code -2019 | Message: Margin is insufficient.
+2026-06-12 18:29:13 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 18:29:13 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.0001, price=None
+2026-06-12 18:29:13 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.0001, 'price': None}
+2026-06-12 18:29:13 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.0001, price=None
+2026-06-12 18:29:13 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.0001}
+2026-06-12 18:29:13 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.0001&timestamp=1781269153263&recvWindow=5000&signature=***
+2026-06-12 18:29:13 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'wnMs...qFK6'}
+2026-06-12 18:29:14 [INFO] bot.client: API Response received: Status 400 | Time 948 ms
+2026-06-12 18:29:14 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Content-Length': '99', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 12:59:14 GMT', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Server': 'nginx', 'x-mbx-used-weight-1m': '-1', 'x-mbx-order-count-10s': '1', 'x-mbx-order-count-1m': '1', 'x-response-time': '4ms', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 422d6a23c227a7443ea991baedcf7612.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'KIX82-P4', 'X-Amz-Cf-Id': 'F_VHg5PFTzWWfRKtDUY2cI_qHACYmm7TpKtKY0LYIiebnuwvMgR5FQ=='}
+2026-06-12 18:29:14 [DEBUG] bot.client: Response body: {"code":-4164,"msg":"Order's notional must be no smaller than 50 (unless you choose reduce only)."}
+2026-06-12 18:29:14 [WARNING] bot.client: API returned error: Status 400 | Code -4164 | Message: Order's notional must be no smaller than 50 (unless you choose reduce only).
+2026-06-12 18:29:58 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 18:29:58 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.0005, price=None
+2026-06-12 18:29:58 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.0005, 'price': None}
+2026-06-12 18:29:58 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.0005, price=None
+2026-06-12 18:29:58 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.0005}
+2026-06-12 18:29:58 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.0005&timestamp=1781269198705&recvWindow=5000&signature=***
+2026-06-12 18:29:58 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'wnMs...qFK6'}
+2026-06-12 18:29:59 [INFO] bot.client: API Response received: Status 400 | Time 717 ms
+2026-06-12 18:29:59 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Content-Length': '99', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 12:59:59 GMT', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Server': 'nginx', 'x-mbx-used-weight-1m': '-1', 'x-mbx-order-count-10s': '1', 'x-mbx-order-count-1m': '2', 'x-response-time': '0ms', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 7648e21780402123459de5efce34ca3e.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'KIX82-P4', 'X-Amz-Cf-Id': '538agylanFsvphG0VyIJBgcI4tKzK3mPbXou--O113Pu4J1GAuZXtg=='}
+2026-06-12 18:29:59 [DEBUG] bot.client: Response body: {"code":-4164,"msg":"Order's notional must be no smaller than 50 (unless you choose reduce only)."}
+2026-06-12 18:29:59 [WARNING] bot.client: API returned error: Status 400 | Code -4164 | Message: Order's notional must be no smaller than 50 (unless you choose reduce only).
+2026-06-12 18:30:59 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 18:30:59 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.0001, price=None
+2026-06-12 18:30:59 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.0001, 'price': None}
+2026-06-12 18:30:59 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.0001, price=None
+2026-06-12 18:30:59 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.0001}
+2026-06-12 18:30:59 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.0001&timestamp=1781269259993&recvWindow=5000&signature=***
+2026-06-12 18:30:59 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'wnMs...qFK6'}
+2026-06-12 18:31:00 [INFO] bot.client: API Response received: Status 400 | Time 899 ms
+2026-06-12 18:31:00 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Content-Length': '99', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 13:01:00 GMT', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Server': 'nginx', 'x-mbx-used-weight-1m': '-1', 'x-mbx-order-count-10s': '1', 'x-mbx-order-count-1m': '1', 'x-response-time': '0ms', 'Access-Control-Allow-Origin': '*', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 4bb03765d4fe1b0dfb8fca6c44ab4450.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'KIX82-P4', 'X-Amz-Cf-Id': 'qIxsXf1xV20VPu_M38t0nk_Qi3t0fSMBEXvCSfahfLZjVsAMfUao7Q=='}
+2026-06-12 18:31:00 [DEBUG] bot.client: Response body: {"code":-4164,"msg":"Order's notional must be no smaller than 50 (unless you choose reduce only)."}
+2026-06-12 18:31:00 [WARNING] bot.client: API returned error: Status 400 | Code -4164 | Message: Order's notional must be no smaller than 50 (unless you choose reduce only).
+2026-06-12 18:31:11 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 18:31:11 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.001, price=None
+2026-06-12 18:31:11 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-06-12 18:31:11 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-06-12 18:31:11 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-06-12 18:31:11 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1781269271337&recvWindow=5000&signature=***
+2026-06-12 18:31:11 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'wnMs...qFK6'}
+2026-06-12 18:31:12 [INFO] bot.client: API Response received: Status 200 | Time 707 ms
+2026-06-12 18:31:12 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 13:01:11 GMT', 'x-xss-protection': '1; mode=block', 'Content-Encoding': 'gzip', 'Server': 'nginx', 'Vary': 'Accept-Encoding', 'x-mbx-used-weight-1m': '-1', 'x-mbx-order-count-10s': '1', 'x-mbx-order-count-1m': '2', 'x-response-time': '0ms', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Content-Security-Policy': "default-src 'self'", 'cache-control': 'no-cache, no-store, must-revalidate', 'expires': '0', 'pragma': 'no-cache', 'strict-transport-security': 'max-age=31536000; includeSubdomains', 'x-content-type-options': 'nosniff', 'x-frame-options': 'SAMEORIGIN', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 9c6c887acfbea36a5a15ae664d65dd90.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'KIX82-P4', 'X-Amz-Cf-Id': 'qORW1dSlSZpZXia9TeNlvKkK0l9zqCEv8ytHfNSohhvkpXpO7FZ85A=='}
+2026-06-12 18:31:12 [DEBUG] bot.client: Response body: {"orderId":15022128742,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"KE4fKlPOTfycehu4gW5Er2","price":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1781269271883}
+2026-06-12 18:31:12 [INFO] bot.orders: Order placed successfully: orderId=15022128742, status=NEW
+2026-06-12 18:33:27 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 18:33:27 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=SELL, type=LIMIT, quantity=0.001, price=200000.0
+2026-06-12 18:33:27 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 200000.0}
+2026-06-12 18:33:27 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=SELL, type=LIMIT, qty=0.001, price=200000.0
+2026-06-12 18:33:27 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 200000.0, 'timeInForce': 'GTC'}
+2026-06-12 18:33:27 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.001&price=200000.0&timeInForce=GTC&timestamp=1781269407851&recvWindow=5000&signature=***
+2026-06-12 18:33:27 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'wnMs...qFK6'}
+2026-06-12 18:33:28 [INFO] bot.client: API Response received: Status 200 | Time 908 ms
+2026-06-12 18:33:28 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 13:03:28 GMT', 'x-xss-protection': '1; mode=block', 'Content-Encoding': 'gzip', 'Server': 'nginx', 'Vary': 'Accept-Encoding', 'x-mbx-used-weight-1m': '-1', 'x-mbx-order-count-10s': '1', 'x-mbx-order-count-1m': '1', 'x-response-time': '1ms', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, OPTIONS', 'Content-Security-Policy': "default-src 'self'", 'cache-control': 'no-cache, no-store, must-revalidate', 'expires': '0', 'pragma': 'no-cache', 'strict-transport-security': 'max-age=31536000; includeSubdomains', 'x-content-type-options': 'nosniff', 'x-frame-options': 'SAMEORIGIN', 'X-Cache': 'Miss from cloudfront', 'Via': '1.1 7d541dcfab15db78af02438de657791a.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'KIX82-P4', 'X-Amz-Cf-Id': '64AvXKZEDaAQDLir5misyhdEQvI0_XifqU2VqN9f667Zwq-CGK5bTA=='}
+2026-06-12 18:33:28 [DEBUG] bot.client: Response body: {"orderId":15022244986,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"lJfYVC5gnE8qwRw1pMuy4b","price":"200000.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1781269408601}
+2026-06-12 18:33:28 [INFO] bot.orders: Order placed successfully: orderId=15022244986, status=NEW

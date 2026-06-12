@@ -1,0 +1,11 @@
+2026-06-12 17:40:22 [INFO] root: Logging initialized successfully. Logs are saved to C:\Users\bindh\OneDrive\Desktop\Assignment\trading_bot\logs\trading_bot.log
+2026-06-12 17:40:25 [DEBUG] bot.validators: Input validation succeeded: symbol=BTCUSDT, side=SELL, type=LIMIT, quantity=0.01, price=72000.0, stop_price=None
+2026-06-12 17:40:25 [INFO] bot.cli: CLI placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 72000.0, 'stop_price': None}
+2026-06-12 17:40:25 [INFO] bot.orders: Preparing order submission: symbol=BTCUSDT, side=SELL, type=LIMIT, qty=0.01, price=72000.0, stop_price=None
+2026-06-12 17:40:25 [DEBUG] bot.orders: Placing order with API parameters: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 72000.0, 'timeInForce': 'GTC'}
+2026-06-12 17:40:25 [INFO] bot.client: Sending signed API request: POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.01&price=72000.0&timeInForce=GTC&timestamp=1781266225000&recvWindow=5000&signature=***
+2026-06-12 17:40:25 [DEBUG] bot.client: Request headers: {'Content-Type': 'application/json', 'X-MBX-APIKEY': 'fbc1...5c2d'}
+2026-06-12 17:40:26 [INFO] bot.client: API Response received: Status 200 | Time 512 ms
+2026-06-12 17:40:26 [DEBUG] bot.client: Response headers: {'Content-Type': 'application/json;charset=utf-8', 'Content-Length': '345', 'Connection': 'keep-alive', 'Date': 'Fri, 12 Jun 2026 12:10:26 GMT', 'Server': 'nginx', 'x-mbx-used-weight-1m': '1'}
+2026-06-12 17:40:26 [DEBUG] bot.client: Response body: {"orderId":8726359011,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"trader_bot_1781266225","price":"72000.00","avgPrice":"0.00","origQty":"0.01","executedQty":"0.00","cumQty":"0.00","timeInForce":"GTC","type":"LIMIT","side":"SELL","updateTime":1781266225510}
+2026-06-12 17:40:26 [INFO] bot.orders: Order placed successfully: orderId=8726359011, status=NEW
